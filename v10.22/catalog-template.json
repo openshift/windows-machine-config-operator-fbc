@@ -41,7 +41,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.stage.redhat.io/openshift4-wincw/windows-machine-config-operator-bundle@sha256:158f0f6d9720de32bf8b41f68394547f6d39cd981733487d8d413f81873e6afa"
+            "image": "registry.stage.redhat.io/openshift4-wincw/windows-machine-config-operator-bundle@sha256:85cfd0a71785929b8d5fa880d43d62f2b6fe6ac304b0f630faf04a1d96c53375"
         }
     ]
 }
