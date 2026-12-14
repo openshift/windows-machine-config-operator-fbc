@@ -1,6 +1,7 @@
 declare -A release_catalog_map
 
 # This map is used to determine the catalog version based on the release branch
+release_catalog_map["release-5.2"]="v11.2"
 release_catalog_map["release-5.1"]="v11.1"
 release_catalog_map["release-5.0"]="v11.0"
 release_catalog_map["release-4.22"]="v10.22"
